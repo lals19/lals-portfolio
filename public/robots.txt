@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lals19.dev/sitemap.xml

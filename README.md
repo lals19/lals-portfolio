@@ -41,7 +41,9 @@ The `TODO` comment in `app/api/contact/route.ts` marks exactly where to add this
 
 ## Resume
 
-Replace `public/resume.pdf` with your actual CV — the "Download CV" button in the hero links there.
+My CV is included in the `public` folder:
+
+`public/Lals_Bisrat_Tibebu_CV.pdf`
 
 ## Deployment
 
